@@ -1,23 +1,23 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="581k4An-7kLhVECXVbx0">
-    <mxGraphModel dx="722" dy="749" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1158" dy="2655" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="540" width="680" x="60" y="-820" as="geometry" />
+        </mxCell>
         <mxCell id="1-a5UU9X-_EcHBfE-J9n-11" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="330" width="330" x="40" y="90" as="geometry" />
+          <mxGeometry height="370" width="370" x="40" y="50" as="geometry" />
         </mxCell>
         <mxCell id="1-a5UU9X-_EcHBfE-J9n-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="Bay board stay up&amp;nbsp;" vertex="1">
           <mxGeometry height="60" width="120" x="130" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="1-a5UU9X-_EcHBfE-J9n-6" edge="1" parent="1" source="1-a5UU9X-_EcHBfE-J9n-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1-a5UU9X-_EcHBfE-J9n-4" value="">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="1-a5UU9X-_EcHBfE-J9n-6" edge="1" parent="1" source="1-a5UU9X-_EcHBfE-J9n-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.637;entryY=0.037;entryDx=0;entryDy=0;entryPerimeter=0;" target="HHhhy6Rv_Jgey1bvBPCv-26" value="">
+          <mxGeometry relative="1" x="0.0893" as="geometry">
             <mxPoint x="190" y="190" as="sourcePoint" />
-            <mxPoint x="230" y="290" as="targetPoint" />
+            <mxPoint x="159.9999999999999" y="310" as="targetPoint" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="1-a5UU9X-_EcHBfE-J9n-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Truck is loading&amp;nbsp;" vertex="1">
-          <mxGeometry height="60" width="120" x="100" y="310" as="geometry" />
         </mxCell>
         <mxCell id="1-a5UU9X-_EcHBfE-J9n-13" edge="1" parent="1" source="1-a5UU9X-_EcHBfE-J9n-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="1-a5UU9X-_EcHBfE-J9n-11" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -42,6 +42,74 @@
         </mxCell>
         <mxCell id="1-a5UU9X-_EcHBfE-J9n-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="changes" vertex="1">
           <mxGeometry height="30" width="79" x="582.5" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Websockets: Two way communication between client and the server over single connection." vertex="1">
+          <mxGeometry height="90" width="148.5" x="661.5" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="loading-bay board: load and unload truck" vertex="1">
+          <mxGeometry height="60" width="140" x="670" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="195" x="420" y="-618" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-15" edge="1" parent="1" source="HHhhy6Rv_Jgey1bvBPCv-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HHhhy6Rv_Jgey1bvBPCv-6">
+          <mxGeometry relative="1" x="-0.1785" as="geometry">
+            <mxPoint x="400" y="-559" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-7" parent="1" style="strokeColor=#ffffff;sketch=0;html=1;pointerEvents=1;dashed=0;fillColor=#036897;strokeWidth=2;verticalLabelPosition=bottom;verticalAlign=top;align=center;outlineConnect=0;shape=mxgraph.cisco.people.androgenous_person;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="82" width="69" x="210" y="-600" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-16" edge="1" parent="1" source="HHhhy6Rv_Jgey1bvBPCv-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HHhhy6Rv_Jgey1bvBPCv-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-8" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/other/Defender_Slot.svg;points=[[0.514,0,0],[0.514,1,0],[0,0.5,0],[1,0.481,0],[0.99,0.003,0],[0.997,0.99,0],[0.013,0.982,0],[0.018,0.013,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="68" width="68" x="290" y="-730" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-10" edge="1" parent="1" source="HHhhy6Rv_Jgey1bvBPCv-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HHhhy6Rv_Jgey1bvBPCv-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Dispatcher book slot" vertex="1">
+          <mxGeometry height="30" width="79" x="150.5" y="-711" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-11" parent="1" style="shape=mxgraph.signs.transportation.truck_1;html=1;pointerEvents=1;fillColor=#000000;strokeColor=none;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="51" width="99" x="468" y="-569" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-18" edge="1" parent="1" source="HHhhy6Rv_Jgey1bvBPCv-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HHhhy6Rv_Jgey1bvBPCv-17" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="358" y="-696" as="sourcePoint" />
+            <mxPoint x="518" y="-618" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="loading bay baord" vertex="1">
+          <mxGeometry height="30" width="107" x="460" y="-618" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Terminal operator" vertex="1">
+          <mxGeometry height="30" width="160" x="198" y="-618" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-20" parent="1" style="verticalLabelPosition=bottom;aspect=fixed;html=1;shape=mxgraph.salesforce.personalization;fillColor=none;strokeColor=none;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="111.38" width="148.5" x="460" y="-440" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-21" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;Finance review delivery tickets&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="210" x="250" y="-420" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-22" edge="1" parent="1" source="HHhhy6Rv_Jgey1bvBPCv-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.605;entryY=1.125;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="HHhhy6Rv_Jgey1bvBPCv-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Old Setup (Spreadsheet and Email)" vertex="1">
+          <mxGeometry height="30" width="210" x="295" y="-820" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Orion ERP&amp;nbsp;&lt;br&gt;(Exchange orders and devlieries)" vertex="1">
+          <mxGeometry height="60" width="210" x="40" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-26" parent="1" style="shape=mxgraph.signs.transportation.truck_1;html=1;pointerEvents=1;fillColor=#000000;strokeColor=none;verticalLabelPosition=bottom;verticalAlign=top;align=center;labelPerimeter=1;" value="Truck is loading" vertex="1">
+          <mxGeometry height="51" width="99" x="120" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-30" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="ERP&amp;nbsp;&lt;br&gt;Enterprise resource planning" vertex="1">
+          <mxGeometry height="60" width="120" x="670" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="HHhhy6Rv_Jgey1bvBPCv-31" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/other/Defender_Slot.svg;points=[[0.514,0,0],[0.514,1,0],[0,0.5,0],[1,0.481,0],[0.99,0.003,0],[0.997,0.99,0],[0.013,0.982,0],[0.018,0.013,0]];labelPerimeter=1;" value=" " vertex="1">
+          <mxGeometry height="68" width="68" x="420" y="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
